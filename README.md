@@ -146,8 +146,3 @@ The experiments demonstrate how latent dimensionality and the β parameter affec
 
 Lower β values generally improve reconstruction quality, while higher β values encourage a more regularized and interpretable latent representation.
 
--
-
-## License
-
-This repository is intended for educational purposes.
